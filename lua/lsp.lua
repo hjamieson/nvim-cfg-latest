@@ -43,6 +43,8 @@ vim.lsp.config('lua_ls', {
 -- last thing we do is call enable.
 vim.lsp.enable('rust_analyzer')
 vim.lsp.enable('lua_ls')
+vim.lsp.enable("basedpyright")
+vim.lsp.enable("ruff")
 
 -- add some shortcuts:
 vim.keymap.set('n', ']d', vim.diagnostic.goto_next)
@@ -50,3 +52,6 @@ vim.keymap.set('n', '[d', vim.diagnostic.goto_prev)
 
 -- adding completeopt here until I find a better place:
 vim.o.completeopt = 'menu,menuone,noselect,fuzzy'
+
+-- setting well-known alternative for grr:
+vim.keymap.set({ 'n', 'v' }, '<leader>ca', vim.lsp.buf.code_action)

@@ -41,6 +41,8 @@ vim.o.confirm = true
 vim.o.tabstop = 4
 vim.o.softtabstop = 4
 vim.o.shiftwidth = 4
+-- when I split vert, I want it on the right:
+vim.o.splitright = true
 
 -- AUTOCOMMANDS (EVENT HANDLERS)
 --
