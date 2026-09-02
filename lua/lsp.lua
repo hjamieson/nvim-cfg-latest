@@ -45,10 +45,12 @@ vim.lsp.enable('rust_analyzer')
 vim.lsp.enable('lua_ls')
 vim.lsp.enable("basedpyright")
 vim.lsp.enable("ruff")
+vim.lsp.enable("gopls")
 
 -- add some shortcuts:
 vim.keymap.set('n', ']d', vim.diagnostic.goto_next)
 vim.keymap.set('n', '[d', vim.diagnostic.goto_prev)
+vim.keymap.set('n', '<leader>E', vim.diagnostic.open_float, { desc = 'open float' })
 
 -- adding completeopt here until I find a better place:
 vim.o.completeopt = 'menu,menuone,noselect,fuzzy'
