@@ -9,8 +9,11 @@ vim.pack.add({
 	'https://github.com/MunifTanjim/nui.nvim',
 	'https://github.com/nvim-tree/nvim-web-devicons',
 	"https://github.com/nvim-telescope/telescope.nvim",
+	"https://github.com/ellisonleao/gruvbox.nvim",
 })
 vim.cmd.colorscheme("terafox")
 
 require('lsp')
 require('plugins')
+
+require('gruvbox').setup()
