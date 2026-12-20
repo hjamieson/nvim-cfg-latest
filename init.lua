@@ -2,6 +2,7 @@ require('options')
 
 vim.pack.add({
 	"https://github.com/EdenEast/nightfox.nvim.git",
+	"https://github.com/rebelot/kanagawa.nvim.git",
 	"https://github.com/thesimonho/kanagawa-paper.nvim.git",
 	"https://github.com/neovim/nvim-lspconfig",
 	{ src = 'https://github.com/nvim-neo-tree/neo-tree.nvim', version = vim.version.range('3') },
@@ -11,7 +12,7 @@ vim.pack.add({
 	"https://github.com/nvim-telescope/telescope.nvim",
 	"https://github.com/ellisonleao/gruvbox.nvim",
 })
-vim.cmd.colorscheme("terafox")
+vim.cmd.colorscheme("kanagawa")
 
 require('lsp')
 require('plugins')
