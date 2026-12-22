@@ -44,6 +44,12 @@ vim.o.shiftwidth = 4
 -- when I split vert, I want it on the right:
 vim.o.splitright = true
 
+-- turn off unwanted providers
+vim.g.loaded_node_provider = 0
+vim.g.loaded_perl_provider = 0
+vim.g.loaded_ruby_provider = 0
+
+
 -- AUTOCOMMANDS (EVENT HANDLERS)
 --
 -- See `:h lua-guide-autocommands`, `:h autocmd`, `:h nvim_create_autocmd()`
